@@ -1,0 +1,11 @@
+{
+  "blind":[900,900], "scope":[600,600], "unseen":[750,750],
+  "wild":[20,20], "dialogues":[60,60], "compare_cases":[75,75],
+  "held6":[48,50], "cold6":[12,30], "paths":[360,360],
+  "mixedfields":[200,200],
+  "Track Mascot using cues mascot,talisman,emblem":[16,16],
+  "Track Editor using cues editor,copyeditor,redactor":[16,16],
+  "Track Codename using cues codename,alias,callsign":[16,16],
+  "limits":[18,18],"explanations":[720,720],
+  "cli":{"manual":[400,400],"variants":[375,400],"fresh":[400,400],"missing":[400,400]}
+}
